@@ -1,2 +1,2 @@
-* [Home](https://github.com/kundajelab/chrombpnet/wiki/Home)
-* [Installation](https://github.com/kundajelab/chrombpnet/wiki/Installation)
+* [Home](https://github.com/kundajelab/chrombpnet-figures/wiki)
+* [Figure1](https://github.com/kundajelab/chrombpnet-figures/wiki/Figure1.md)
