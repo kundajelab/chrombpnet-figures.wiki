@@ -5,4 +5,3 @@
 * [Figure4](https://github.com/kundajelab/chrombpnet-figures/wiki/Figure4.md)
 * [Figure5](https://github.com/kundajelab/chrombpnet-figures/wiki/Figure5.md)
 * [Figure6](https://github.com/kundajelab/chrombpnet-figures/wiki/Figure6.md)
-* [Figure7](https://github.com/kundajelab/chrombpnet-figures/wiki/Figure7.md)
