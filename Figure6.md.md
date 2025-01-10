@@ -48,10 +48,21 @@ Reproducing Figures 6 and 7.
 ## SPI1 binding QTLs
 
 * Run src/figures_factory/Fig6/preprocessing/format_spi1_bqtls.ipynb with the following inputs
+  * Get SPI1 binding QTLs from https://www.sciencedirect.com/science/article/pii/S0092867416303397?via%3Dihub (Get effect sizes from DragonNN, Ashley correspondence)
+  * Obtain chrombpnet predictions using https://github.com/kundajelab/variant-scorer/ for the corresponding models
 
-## MPRA variants
-
-## GWAS Blood trais
+## GWAS Blood traits
 
 * Run src/figures_factory/Fig6/preprocessing/format_blood_traits.ipynb with the following inputs
+  * Fine mapped blood traits (Rosa Ma from Jesse Engreitz lab)
+  * Backgrounds : For our control set, we collated common background variants from
+https://alkesgroup.broadinstitute.org/LDSCORE/baseline_v1.1_hg38_annots/. We annotated the
+genome into different regions using GENCODEv29, retaining only variants that were neither
+coding, nor in transcription start sites (TSS), nor in splice sites. To identify alleles based on rsids,
+we used the database available at
+https://ftp.ncbi.nih.gov/snp/organisms/human_9606_b151_GRCh38p7/VCF/00-
+common_all.vcf.gz, filtering out variants without allele information. We separated entries with
+multiple alternate alleles, resulting in 11,903,173 control variants.
+  * Obtain chrombpnet predictions using https://github.com/kundajelab/variant-scorer/ for the corresponding models
+
  
