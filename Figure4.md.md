@@ -9,11 +9,11 @@
 
 # C. Balloon plot with recalls
 
-* Run FiNeMO using 572M modisco object on all the contribution scores from subsampled models - script: TODO
+* Run FiNeMO using 572M modisco object on all the contribution scores from subsampled models - [scripts](https://github.com/kundajelab/chrombpnet-figures/tree/main/src/figures_factory/Fig4/scripts/finemo)
 * First run [4c_comparing_hit_calls_finemo_profile.ipynb](https://github.com/kundajelab/chrombpnet-figures/blob/main/src/figures_factory/Fig4/4c_comparing_hit_calls_finemo_profile.ipynb) followed by [4c_balloon_plot_for_recall_finemo_profile.ipynb](https://github.com/kundajelab/chrombpnet-figures/blob/main/src/figures_factory/Fig4/4c_balloon_plot_for_recall_finemo_profile.ipynb) to get balloo plot
 
 
 # D. Marginal Footprints
 
-* Run scripts in src/figures_factory/Fig4/scripts/ to get marginal footprints
+* Run scripts in src/figures_factory/Fig4/scripts/marginal_footprinting/ to get marginal footprints
 * Run [4d_marginal_footprinting_motifs.ipynb](https://github.com/kundajelab/chrombpnet-figures/blob/main/src/figures_factory/Fig4/4d_marginal_footprinting_motifs.ipynb) to get marginal footprinting plots
