@@ -13,7 +13,7 @@ Reproducing Figures 6 and 7.
   * Download Supplementary Table 1 from the deltaSVM study (Lee et al. 2015), available at https://staticcontent.springer.com/esm/art%3A10.1038%2Fng.3331/MediaObjects/41588_2015_BFng3331_MOESM26_ESM.xlsx 
   * Obtain the actual effect sizes from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31388 (file: GSE31388_dsQtlTable.txt.gz).
   * Obtain chrombpnet predictions using https://github.com/kundajelab/variant-scorer/ for the corresponding models
-  * Obtain Enformer variant effect scores (TODO - provide scripts)
+  * Obtain Enformer (reported) scores from https://console.cloud.google.com/storage/browser/dm-enformer/variant-scores/1000-genomes/enformer;tab=objects?prefix=&forceOnObjectsSortingFiltering=false
 
 ## European CaQTLs
 
@@ -21,7 +21,7 @@ Reproducing Figures 6 and 7.
   * Download summary stats and QTLs available at https://zenodo.org/records/13848268 (file: QTD100018.all.tsv.gz) and corresponding peaks at [QTD100018_peak_metadata.tsv.gz](https://zenodo.org/records/13848268/files/QTD100018_peak_metadata.tsv.gz?download=1)
   * Obtain broad peaks called across individuals (correspondence: Kaur Alasoo), expand to ±100 bp of the summit for the top 50K peaks for each individual
   * Obtain chrombpnet predictions using https://github.com/kundajelab/variant-scorer/ for the corresponding models
-  * Obtain Enformer variant effect scores (TODO - provide scripts)
+  * Obtain Enformer (reported) scores from https://console.cloud.google.com/storage/browser/dm-enformer/variant-scores/1000-genomes/enformer;tab=objects?prefix=&forceOnObjectsSortingFiltering=false
 
 ## African CaQTLs
 
@@ -29,7 +29,7 @@ Reproducing Figures 6 and 7.
   * Obtain effect sizes from original source paper https://pmc.ncbi.nlm.nih.gov/articles/PMC10659267/ (correspondence: Soumya kundu)
   * Obtain broad peaks called across individuals (correspondence: Kaur Alasoo), expand to ±100 bp of the summit for the top 50K peaks for each individual
   * Obtain chrombpnet predictions using https://github.com/kundajelab/variant-scorer/ for the corresponding models
-  * Obtain Enformer variant effect scores (TODO - provide scripts)
+  * OObtain Enformer (reported) scores from https://console.cloud.google.com/storage/browser/dm-enformer/variant-scores/1000-genomes/enformer;tab=objects?prefix=&forceOnObjectsSortingFiltering=false
 
 ## SMC CaQTLs
 
@@ -50,6 +50,7 @@ Reproducing Figures 6 and 7.
 * Run src/figures_factory/Fig6/preprocessing/format_spi1_bqtls.ipynb with the following inputs
   * Get SPI1 binding QTLs from https://www.sciencedirect.com/science/article/pii/S0092867416303397?via%3Dihub (Get effect sizes from DragonNN, Ashley correspondence)
   * Obtain chrombpnet predictions using https://github.com/kundajelab/variant-scorer/ for the corresponding models
+  * Obtain Enformer (reported) scores from https://console.cloud.google.com/storage/browser/dm-enformer/variant-scores/1000-genomes/enformer;tab=objects?prefix=&forceOnObjectsSortingFiltering=false
 
 ## GWAS Blood traits
 
