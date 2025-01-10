@@ -12,7 +12,7 @@
 
 # C. Marginal footprinting  (IMR90 AP1-TEAD heterodimer)
   * Download IMR90 models from ENCODE portal and corresponding TF MODISCO object
-  * Use TF MODISCO object and generate PWM matrices using [make_pwm_matrix.ipynb](https://github.com/kundajelab/chrombpnet-figures/blob/main/src/figures_factory/Fig5/make_pwm_matrix.ipynb) Run src/figures_factory/Fig5/5c_heterodimer_modisco_motif_make.ipynb on TF MODISCO object to get heterdimer figure.
+  * Use TF MODISCO object and generate PWM matrices using [make_pwm_matrix.ipynb](https://github.com/kundajelab/chrombpnet-figures/blob/main/src/figures_factory/Fig5/make_pwm_matrix.ipynb) Run [5c_heterodimer_modisco_motif_make.ipynb](https://github.com/kundajelab/chrombpnet-figures/blob/main/src/figures_factory/Fig5/5c_heterodimer_modisco_motif_make.ipynb) on TF MODISCO object to get heterodimer figure.
   * [5c_heterodimers_coordinated_effect_atac-ap1-tead.ipynb](https://github.com/kundajelab/chrombpnet-figures/blob/main/src/figures_factory/Fig5/5c_heterodimers_coordinated_effect_atac-ap1-tead.ipynb) and [5c_heterodimers_syntax_ap1_tead_all_spacing_atac.ipynb](https://github.com/kundajelab/chrombpnet-figures/blob/main/src/figures_factory/Fig5/5c_heterodimers_syntax_ap1_tead_all_spacing_atac.ipynb) to get marginal footprints for heterdimer motif and simulate various spacing between AP1 and TEAD heterodimer. 
 
 # D. Locus plot
