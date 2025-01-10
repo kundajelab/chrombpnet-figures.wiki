@@ -14,6 +14,7 @@ Reproducing Figures 6 and 7.
   * Obtain the actual effect sizes from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31388 (file: GSE31388_dsQtlTable.txt.gz).
   * Obtain chrombpnet predictions using https://github.com/kundajelab/variant-scorer/ for the corresponding models
   * Obtain Enformer (reported) scores from https://console.cloud.google.com/storage/browser/dm-enformer/variant-scores/1000-genomes/enformer;tab=objects?prefix=&forceOnObjectsSortingFiltering=false
+  * TODO: script to recompute Enformer scores
 
 ## European CaQTLs
 
@@ -22,6 +23,7 @@ Reproducing Figures 6 and 7.
   * Obtain broad peaks called across individuals (correspondence: Kaur Alasoo), expand to ±100 bp of the summit for the top 50K peaks for each individual
   * Obtain chrombpnet predictions using https://github.com/kundajelab/variant-scorer/ for the corresponding models
   * Obtain Enformer (reported) scores from https://console.cloud.google.com/storage/browser/dm-enformer/variant-scores/1000-genomes/enformer;tab=objects?prefix=&forceOnObjectsSortingFiltering=false
+  * TODO: script to recompute Enformer scores
 
 ## African CaQTLs
 
@@ -30,6 +32,7 @@ Reproducing Figures 6 and 7.
   * Obtain broad peaks called across individuals (correspondence: Kaur Alasoo), expand to ±100 bp of the summit for the top 50K peaks for each individual
   * Obtain chrombpnet predictions using https://github.com/kundajelab/variant-scorer/ for the corresponding models
   * OObtain Enformer (reported) scores from https://console.cloud.google.com/storage/browser/dm-enformer/variant-scores/1000-genomes/enformer;tab=objects?prefix=&forceOnObjectsSortingFiltering=false
+  * TODO: script to recompute Enformer scores
 
 ## SMC CaQTLs
 
@@ -51,6 +54,7 @@ Reproducing Figures 6 and 7.
   * Get SPI1 binding QTLs from https://www.sciencedirect.com/science/article/pii/S0092867416303397?via%3Dihub (Get effect sizes from DragonNN, Ashley correspondence)
   * Obtain chrombpnet predictions using https://github.com/kundajelab/variant-scorer/ for the corresponding models
   * Obtain Enformer (reported) scores from https://console.cloud.google.com/storage/browser/dm-enformer/variant-scores/1000-genomes/enformer;tab=objects?prefix=&forceOnObjectsSortingFiltering=false
+  * TODO: script to recompute Enformer scores
 
 ## GWAS Blood traits
 
